@@ -292,10 +292,55 @@
     <div class="container">
         <div class="header">
             <h1>Numerical Relativity Papers</h1>
-            <div class="last-updated">Last updated: 2026-12-08 17:49:31 UTC</div>
+            <div class="last-updated">Last updated: 2026-12-09 20:08:59 UTC</div>
         </div>
         
         <main>
+
+            <article class="paper">
+                <div class="paper-date">08 December 2026</div>
+                <div class="paper-title">
+                    <a href="https://arxiv.org/abs/2612.13688v1" target="_blank" rel="noopener">Assessing waveform errors for aligned-spin massive black hole binaries observed with LISA</a>
+                </div>
+                <div class="abstract-section">
+                    <div class="abstract-toggle">
+                        <span class="arrow">▶</span>
+                        <span>Abstract</span>
+                    </div>
+                </div>
+                <div class="paper-authors">Sylvain Marsat</div>
+                <div class="paper-abstract">LISA is expected to detect signals from the coalescences of Massive Black Hole Binaries (MBHBs) with large signal-to-noise ratios, up to several thousands. This will open an unprecedented science case, but poses stringent requirements on the accuracy of our approximate waveform models used in data analysis, in order to ensure that systematic errors do not bias these high-precision measurements. In this work, we explore the effect of waveform systematics on MBHBs in LISA, considering only the simple case of spin-aligned, quasi-circular systems, including a limited set of higher harmonics in the waveforms. We inject numerical relativity (NR) surrogate waveforms taken as a reference and recover with various state-of-the art Fourier-domain waveform templates.. We use both Bayesian parameter esimation and approximate estimations of the biases. Significant biases are found to be common with the waveform templates tested, with a strong dependency on total mass, heavier systems being more merger-dominated on top of having a higher signal-to-noise ratio. For a smaller set of high-mass systems with short merger-dominated signals, we also inject NR simulations and recover with an NR surrogate in the time domain; we obtain biases that are significantly reduced, but still non-negligible at the high-mass end of our test. We find that a mismatch-based approximate measure of the importance of biases to be typically pessimistic, but sometimes saturated. We highlight the interplay between systematics and multimodalities in the sky posteriors: systematic errors can reverse the hierarchy between modes in the sky, leading to biased posteriors favoring the wrong sky mode.</div>
+            </article>
+
+            <article class="paper">
+                <div class="paper-date">08 December 2026</div>
+                <div class="paper-title">
+                    <a href="https://arxiv.org/abs/2612.13345v1" target="_blank" rel="noopener">Scalar-Induced Gravitational Waves in Full Numerical Relativity: Diagnostics and Gauge Dependence</a>
+                </div>
+                <div class="abstract-section">
+                    <div class="abstract-toggle">
+                        <span class="arrow">▶</span>
+                        <span>Abstract</span>
+                    </div>
+                </div>
+                <div class="paper-authors">Zhuan Ning, Xiang-Xi Zeng, Rong-Gen Cai, Shao-Jiang Wang</div>
+                <div class="paper-abstract">We develop a numerical-relativity framework for computing scalar-induced gravitational waves (SIGWs) in full general relativity (GR), without truncating the dynamics at a finite perturbative order. We evolve the Einstein equations coupled to a radiation fluid from superhorizon curvature perturbations through horizon reentry and fully nonlinear gravitational-wave generation. Focusing on Gaussian curvature perturbations with a lognormal power spectrum, we compare two methods of extracting the gravitational-wave signal in full numerical relativity: metric-perturbation extraction and direct transverse-traceless projection of the conformal trace-free extrinsic curvature. We also consider different gauge choices, including geodesic slicing and variants of $1 + \log$ slicing with zero or nonzero shift. With suitably chosen $1 + \log$ slicing and vanishing shift, the two extraction methods agree closely and recover the standard second-order prediction in the weak-amplitude limit. By contrast, geodesic slicing can produce large artificial enhancements. These comparisons support the robustness of the nonlinear spectral changes found in full GR. At fixed integrated amplitude, broadening the primordial spectrum reduces the contrast of higher acoustic resonances and weakens the dominant-peak suppression, while the suppression of integrated spectral power is much less sensitive to the width.</div>
+            </article>
+
+            <article class="paper">
+                <div class="paper-date">08 December 2026</div>
+                <div class="paper-title">
+                    <a href="https://arxiv.org/abs/2612.13329v1" target="_blank" rel="noopener">Scalar-Induced Gravitational Waves in Full General Relativity</a>
+                </div>
+                <div class="abstract-section">
+                    <div class="abstract-toggle">
+                        <span class="arrow">▶</span>
+                        <span>Abstract</span>
+                    </div>
+                </div>
+                <div class="paper-authors">Zhuan Ning, Xiang-Xi Zeng, Rong-Gen Cai, Shao-Jiang Wang</div>
+                <div class="paper-abstract">Scalar-induced gravitational waves (SIGWs) arise from nonlinear interactions of primordial curvature perturbations, calling for a fully nonperturbative treatment at large amplitudes. For the first time, we use numerical-relativity simulations to calculate their spectra in full general relativity. For Gaussian curvature perturbations with a narrow lognormal power spectrum peaked at $k_\star$ and with integrated amplitude $A_ζ$, the extracted spectra recover the standard second-order prediction at small amplitudes. At intermediate amplitudes ($A_ζ\sim 10^{-3}$), the results reveal a multipeaked structure with higher acoustic resonances near $k_n/k_\star \simeq n/\sqrt{3}$. This structure is potentially accessible to space-based interferometers and may provide a distinctive fingerprint of enhanced, narrowly peaked curvature perturbations. At larger amplitudes ($A_ζ\sim 10^{-2}$), the integrated spectral power decreases by about $20%$ relative to second order, while the dominant peak is unexpectedly suppressed by about $50%$, which can bias the inferred primordial black-hole (PBH) abundance by several orders of magnitude. These findings underscore the necessity of full general relativity for modeling SIGWs from large curvature perturbations and inferring the abundance of associated PBHs.</div>
+            </article>
 
             <article class="paper">
                 <div class="paper-date">06 December 2026</div>
@@ -1000,21 +1045,6 @@
                 </div>
                 <div class="paper-authors">Pratul Manna, Tamal RoyChowdhury, Chandra Kant Mishra</div>
                 <div class="paper-abstract">We present $\text{EccHybIMR22}$, a fully analytical <strong>Ecc</strong>entric-<strong>Hyb</strong>rid-<strong>I</strong>nspiral-<strong>M</strong>erger-<strong>R</strong>ingdown model for the quadrupole ($\ell$=$2$, $|m|$=$2$ or simply the <strong>22</strong>) mode. The model is obtained by smoothly attaching an eccentric-inspiral to a quasi-circular-merger-ringdown prescription and is trained on eccentric numerical relativity (NR) simulations with mass ratios $q\leq 10$. In particular, we focus on obtaining a model that is sensitive to large mass ratios ($q>3$). Leveraging the recent expansion of SXS catalog of NR simulations, we construct a set of 91 hybrids (obtained by combining waveforms from post-Newtonian (PN) theory with NR simulations) with a target low total mass limit ($M_{\rm low}$) of $20M_{\odot}$ at an averaged 22 mode frequency of 20Hz, inaccessible with existing NR simulations alone. Employing a little less than a third of these hybrids as targets, we construct $\text{EccHybIMR22}$ and recover $65%$ of the hybrids from the remaining set with mismatches smaller than $\sim3%$ for a total mass of $40M_\odot$ (chosen arbitrarily) and orbital eccentricity $e_{\rm 20Hz}\lesssim0.33$ ($e_{\rm 20Hz}\lesssim 0.12$) for mass ratios $q\leq3$ ($q>3$). Furthermore, when tested against 175 SXS simulations, the model is able to recover nearly $80%$ of the simulations with similar mismatches for systems with $0\lesssim e^{\rm NR}_{\rm 20Hz}\lesssim 0.3$.</div>
-            </article>
-
-            <article class="paper">
-                <div class="paper-date">10 October 2026</div>
-                <div class="paper-title">
-                    <a href="https://arxiv.org/abs/2610.15053v1" target="_blank" rel="noopener">Scalar wave dark matter imprints on binary black hole mergers: dependence on field mass and density</a>
-                </div>
-                <div class="abstract-section">
-                    <div class="abstract-toggle">
-                        <span class="arrow">▶</span>
-                        <span>Abstract</span>
-                    </div>
-                </div>
-                <div class="paper-authors">Yu-Peng Zhang, Shao-Wen Wei, Yu-Xiao Liu</div>
-                <div class="paper-abstract">Dark matter environments can modify binary black hole mergers and imprint their gravitational-wave signals. We perform numerical-relativity simulations of nonspinning binary black holes immersed in complex scalar-field clouds, considering mass ratios $q=1,2,3,$ and $4$ and varying both the dimensionless scalar-field mass $\hat m_Φ=m_ΦM_0$ and initial amplitude $Π_0$, which controls the density. Our initial data keep the scalar energy-density profile and binary geometry unchanged when varying $\hat m_Φ$ at fixed $Π_0$, allowing the dynamical effect of the field mass to be isolated. We find that the scalar environment generally accelerates the merger and significantly modifies the gravitational-wave signal. For unequal-mass binaries, differential scalar-field accretion changes the horizon-mass ratio during inspiral, weakly at low density but substantially at high density, thereby increasing the binary asymmetry before merger. Dense scalar environments suppress the energy and angular momentum carried by gravitational waves. Lighter scalar fields propagate more efficiently to large radii, whereas heavier fields remain more localized and show stronger inward energy transport. Scalar angular-momentum transport is more complex, showing nonmonotonic behavior and even direction reversal near the binary. For unequal-mass systems, gravitational and scalar radiation both carry net linear momentum, and their relative orientation determines whether the recoil is enhanced or suppressed. The largest kick is $2063.6~{\rm km,s^{-1}}$ for $q=2$, $\hat m_Φ=0$, and $Π_0=0.0100$, compared with $137.8~{\rm km,s^{-1}}$ in vacuum. These results show that the scalar-field mass and density jointly control the binary asymmetry, dynamics, radiative channels, and momentum balance.</div>
             </article>
 
         </main>
