@@ -1,5 +1,20 @@
 [
   {
+    "title": "On critical collapse in the $(2+1)$-dimensional Einstein-scalar field system",
+    "authors": [
+      "Serban Cicortas",
+      "Igor Rodnianski"
+    ],
+    "abstract": "We give the first rigorous proof that locally naked singularities can arise in critical collapse, in agreement with numerical relativity predictions. More precisely, we consider the circularly symmetric Einstein-scalar field system in $2+1$ dimensions with a negative cosmological constant. We show that locally naked singularities arise on the threshold of non-collapse and trapped surface formation, by constructing one-parameter families of solutions that interpolate between the two regimes. Additionally, these are the first examples of locally naked singularity spacetimes with regular initial data in the Einstein-scalar field model.",
+    "arxiv_id": "2612.15843v1",
+    "published": "2026-12-09T22:12:46Z",
+    "updated": "2026-12-09T22:12:46Z",
+    "categories": [
+      "gr-qc",
+      "math.AP"
+    ]
+  },
+  {
     "title": "Nonlinear dynamics of black-hole microstates",
     "authors": [
       "Alexandru Dima",
@@ -808,21 +823,6 @@
     "arxiv_id": "2610.20547v1",
     "published": "2026-10-14T17:37:46Z",
     "updated": "2026-10-14T17:37:46Z",
-    "categories": [
-      "gr-qc"
-    ]
-  },
-  {
-    "title": "Large mass-ratio ($3< q \\leq 10$) inspiral-merger-ringdown model for eccentric binary black holes",
-    "authors": [
-      "Pratul Manna",
-      "Tamal RoyChowdhury",
-      "Chandra Kant Mishra"
-    ],
-    "abstract": "We present $\\texttt{EccHybIMR22}$, a fully analytical $\\textbf{Ecc}$entric-$\\textbf{Hyb}$rid-$\\textbf{I}$nspiral-$\\textbf{M}$erger-$\\textbf{R}$ingdown model for the quadrupole ($\\ell$=$2$, $|m|$=$2$ or simply the $\\textbf{22}$) mode. The model is obtained by smoothly attaching an eccentric-inspiral to a quasi-circular-merger-ringdown prescription and is trained on eccentric numerical relativity (NR) simulations with mass ratios $q\\leq 10$. In particular, we focus on obtaining a model that is sensitive to large mass ratios ($q>3$). Leveraging the recent expansion of SXS catalog of NR simulations, we construct a set of 91 hybrids (obtained by combining waveforms from post-Newtonian (PN) theory with NR simulations) with a target low total mass limit ($M_{\\rm low}$) of $20M_{\\odot}$ at an averaged 22 mode frequency of 20Hz, inaccessible with existing NR simulations alone. Employing a little less than a third of these hybrids as targets, we construct $\\texttt{EccHybIMR22}$ and recover $65\\%$ of the hybrids from the remaining set with mismatches smaller than $\\sim3\\%$ for a total mass of $40M_\\odot$ (chosen arbitrarily) and orbital eccentricity $e_{\\rm 20Hz}\\lesssim0.33$ ($e_{\\rm 20Hz}\\lesssim 0.12$) for mass ratios $q\\leq3$ ($q>3$). Furthermore, when tested against 175 SXS simulations, the model is able to recover nearly $80\\%$ of the simulations with similar mismatches for systems with $0\\lesssim e^{\\rm NR}_{\\rm 20Hz}\\lesssim 0.3$.",
-    "arxiv_id": "2610.16958v1",
-    "published": "2026-10-12T15:26:07Z",
-    "updated": "2026-10-12T15:26:07Z",
     "categories": [
       "gr-qc"
     ]
