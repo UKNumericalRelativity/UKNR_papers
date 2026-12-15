@@ -1,5 +1,65 @@
 [
   {
+    "title": "Dynamical formation of bosonic cores in TOV Stars coupled to a massive complex scalar field",
+    "authors": [
+      "Elishah Candanosa",
+      "Miguel Alcubierre",
+      "Matthew P. Smith"
+    ],
+    "abstract": "We present $3+1$ numerical relativity simulations in spherical symmetry of a TOV star accreting a gaussian shell of massive complex scalar field, modeling a bosonic dark matter environment. Under our fully non-linear evolutions, we prove that the scalar field invariably falls into the gravitational potential well of the star, forming a bosonic core, and that gravitational cooling plays a crucial role in the dynamics of the system, shedding the memory of its initial radial distribution. We also show that the late-time core amplitude scales linearly with the initial pulse width and amplitude, making the final boson number scale quadratically with these two parameters. At early times, prior to significant gravitational cooling, the core amplitude also scales linearly with the offset of the initial shell. We also show that the final quasi-stable configuration core's radial extent scales with the mass parameter of the scalar field as $1/m$ following the field's Compton wavelength, while its peak amplitudes scale as $m^{3/2}$. Lastly, we verified that the fundamental oscillation frequencies of the final fermion-boson system become synchronized and proved that the oscillation frequencies of the real and imaginary parts of the scalar field scale linearly with $m$.",
+    "arxiv_id": "2612.18638v1",
+    "published": "2026-12-11T15:02:04Z",
+    "updated": "2026-12-11T15:02:04Z",
+    "categories": [
+      "gr-qc"
+    ]
+  },
+  {
+    "title": "Numerical relativity surrogate for gravitational waveforms from eccentric nonspinning black hole binaries",
+    "authors": [
+      "Adhrit Ravichandran",
+      "Peter James Nee",
+      "Tousif Islam",
+      "Keefe Mitman",
+      "Scott E. Field",
+      "Vijay Varma",
+      "Michael Boyle",
+      "Andrea Ceja",
+      "Lawrence E. Kidder",
+      "Prayush Kumar",
+      "Marlo Morales",
+      "Harald P. Pfeiffer",
+      "Antoni Ramos-Buades",
+      "Katie Rink",
+      "Hannes R Rütter",
+      "Mark A. Scheel",
+      "Md Arif Shaikh",
+      "Daniel Tellez"
+    ],
+    "abstract": "Eccentric compact binaries are expected to contribute to gravitational-wave observations by LIGO/Virgo/KAGRA and the future LISA mission, motivating fast and accurate waveform models. Yet eccentricity introduces oscillations on the orbital timescale that complicate traditional time-domain surrogate modeling. Recent work has shown that modeling the inspiral in the radial-phase domain aligns these oscillations across the parameter space, making the waveforms amenable to traditional surrogate modeling strategies. We utilize this new modeling technique to model the higher-order modes $(2,\\pm1)$, $(2,0)$, $(3,\\pm3)$, $(3,\\pm2)$, $(3,\\pm1)$, $(3,0)$, $(4,\\pm4)$, $(4,\\pm3)$, $(4,\\pm2)$, $(5,\\pm5)$, $(5,\\pm4)$ for nonspinning eccentric binaries with mass ratios $q\\leq4$ and eccentricities $\\lesssim0.33$, where eccentricity is measured at $t=-3000M$ relative to peak amplitude and $M$ is the total mass. The training set for this model consists of $168$ numerical relativity simulations, augmented with $101$ duplications to enforce periodicity in the mean anomaly and to improve performance in the quasicircular limit. We also improve the accuracy of the dominant $(2,2)$ mode compared to previous eccentric surrogates. We find that this approach naturally carries over to the higher-order modes and that the surrogate model NRSurE_q4NoSpin faithfully reproduces the underlying numerical relativity waveforms, with maximum mismatches of $2.84 \\times 10^{-4}$ and median mismatches of $8.13 \\times 10^{-6}$ across the parameter space. The NRSurE_q4NoSpin surrogate and the techniques used to build it paves the way for high-accuracy parameter estimation with eccentric models, leading to improved astrophysical inference and tests of general relativity.",
+    "arxiv_id": "2612.18088v1",
+    "published": "2026-12-11T07:25:07Z",
+    "updated": "2026-12-11T07:25:07Z",
+    "categories": [
+      "gr-qc",
+      "astro-ph.HE"
+    ]
+  },
+  {
+    "title": "Completing the radiation reaction dynamics of eccentric precessing compact binaries at the second post-Newtonian order",
+    "authors": [
+      "Gonzalo Morras"
+    ],
+    "abstract": "Compact binaries are among the best laboratories to test general relativity, and those with precessing spins have a particularly rich phenomenology. However, for more than a decade, the orbit-averaged post-Newtonian (PN) equations that describe precessing binaries without assuming quasi-circular orbits have predicted that in-plane spins make even circular binaries eccentric, contradicting results in the test-mass limit. We show that this eccentricity is an artifact, and that the equations miss two subtle effects of radiation reaction, already at 2PN order. First, part of the angular momentum radiated in gravitational waves is drawn from the spins rather than from the orbit, through a radiation-reaction torque whose omission produces the eccentricity. Second, radiation reaction changes the spin-induced oscillation of the orbital angular momentum, whose mean defines the orbital elements. With the torque, circular orbits remain circular at this order, and the corrected equations recover, for circular orbits, the results derived assuming quasi-circular orbits and, for a test mass, those of black-hole perturbation theory. We test the torque with numerical-relativity simulations of precessing binaries, and find both the eccentricity decay that it predicts and the imbalance between radiated angular momentum and energy that it requires. Waveform models that assume quasi-circular orbits are unaffected, but in eccentric precessing ones the missing torque causes a dephasing that grows with the length of the inspiral. At leading order, it scales as the squared difference of the reduced in-plane spins and inversely with the symmetric mass ratio. The resulting mismatches for LIGO A+, the Einstein Telescope and LISA scale approximately as the square of this dephasing. Their medians are of order $10^{-4}$, and they exceed $10^{-2}$ in up to $7\\%$ of the binaries we consider.",
+    "arxiv_id": "2612.17539v1",
+    "published": "2026-12-10T19:00:03Z",
+    "updated": "2026-12-10T19:00:03Z",
+    "categories": [
+      "gr-qc",
+      "astro-ph.HE"
+    ]
+  },
+  {
     "title": "On critical collapse in the $(2+1)$-dimensional Einstein-scalar field system",
     "authors": [
       "Serban Cicortas",
@@ -795,36 +855,6 @@
     "categories": [
       "gr-qc",
       "astro-ph.CO"
-    ]
-  },
-  {
-    "title": "Numerical simulations of low-mass black hole-neutron star mergers with moderate eccentricities",
-    "authors": [
-      "Ivan Markin",
-      "Gonzalo Morrás",
-      "Tim Dietrich"
-    ],
-    "abstract": "A confident detection of orbital eccentricity in gravitational-wave signals from black hole-neutron star systems would be a strong indicator of their dynamical formation origin. While eccentric waveform models have recently been developed, their validity for analyzing black hole--neutron star signals has yet to be tested against numerical-relativity simulations. Building upon our previous study of quasicircular black hole--neutron star mergers, we perform simulations of a subset of these systems with orbital eccentricities around five times larger than those inferred for GW200105_162426. Additionally, we perform simulations with magnetized matter to assess whether trapped $g$-mode oscillations persist in strongly magnetized disks. Regarding the emitted gravitational-wave signal, we find that the effective one-body waveform model SEOBNRv5EHM shows reasonable agreement unless tidal contributions become important, and the inspiral-only post-Newtonian models pyEFPE/pyEFPEHM show larger disagreement in the late inspiral. For the equal-mass system, which has the largest effective tidal deformability, eccentric tidal corrections have a small but noticeable impact on the phase, $\\sim0.1$ rad. We find an almost negligible impact of eccentricity on the properties of the remnant black hole, and differences of up to a factor of two in the remnant disk mass. Trapped $g$ modes in the accretion disks have the same frequency regardless of the eccentricity, confirming that they depend mainly on the properties of the remnant black hole. We find that when accretion disks are strongly magnetized, they become less dense and have less pronounced structure, and that the trapped $g$ modes previously identified in the unmagnetized cases are efficiently damped.",
-    "arxiv_id": "2610.21560v1",
-    "published": "2026-10-15T09:18:21Z",
-    "updated": "2026-10-15T09:18:21Z",
-    "categories": [
-      "gr-qc",
-      "astro-ph.HE"
-    ]
-  },
-  {
-    "title": "Cubic Quasinormal Modes in the Black-Hole Ringdown",
-    "authors": [
-      "Neev Khera",
-      "Huan Yang"
-    ],
-    "abstract": "We formulate and numerically solve the nonlinear Teukolsky equations through third order, obtaining a first-principles calculation of cubic quasinormal-mode amplitudes for Kerr black holes. Our approach combines lower-order metric reconstruction in split light-cone gauges with a hyperboloidal, compactified formulation solved on complex radial contours. Spin-dependent complex coupling coefficients fix the cubic amplitudes from products of their linear parent amplitudes. We apply these predictions to a nonprecessing numerical-relativity waveform, including cubic products of the $(2,2)$ fundamental mode, its first overtone, and their conjugates. The predicted cubic terms improve agreement over selected early-ringdown fitting windows and shift inferred linear-overtone amplitudes without adding fitting parameters. $3M$ after the peak of $|h_{22}|$, the summed cubic contribution reaches approximately $38\\%$ of the total $h_{22}$ signal; $M$ is the initial total mass. These results identify an appreciable cubic response in early ringdown.",
-    "arxiv_id": "2610.20547v1",
-    "published": "2026-10-14T17:37:46Z",
-    "updated": "2026-10-14T17:37:46Z",
-    "categories": [
-      "gr-qc"
     ]
   }
 ]
