@@ -1,5 +1,24 @@
 [
   {
+    "title": "Towards Higher Accuracy Gravitational Waveforms with Compact Finite Differences",
+    "authors": [
+      "Andrew Carroll",
+      "Nathanael Garey",
+      "Eric W. Hirschmann",
+      "David Neilsen",
+      "Luke Papenfuss",
+      "David F. Van Komen",
+      "James Bleazard"
+    ],
+    "abstract": "Next generation gravitational wave detectors will require numerical relativity waveforms much more accurate than those computed today. To address this challenge, we develop compact finite difference (CFD) operators for numerical relativity and implement them in the Dendro-GR code. We generalize the approach of Wu and Kim, in which boundary closures extrapolate the solution with a high-order polynomial, so that stencils at and near boundaries remain centered-like. Our generalization leaves free parameters in both the interior and boundary stencils, which are fixed to minimize a measure of spectral error. The result is families of spectrally optimized, fourth and sixth order operators for first and second derivatives. We test the operators on the Maxwell equations, Burgers' equation, a nonlinear sigma model, and Teukolsky gravitational waves evolved with the full BSSN equations. In these tests the fourth order CFDs give errors comparable to fourth order explicit operators at twice the resolution, and the sixth order CFDs reduce the error by about an order of magnitude relative to sixth order explicit operators. Finally, we evolve a Schwarzschild black hole in spherical symmetry using the puncture gauge. The presence of the black hole introduces new numerical challenges in using CFDs. We introduce a hybrid CFD operator combined with an explicit operator restricted to a \"core\" region near the singularity. We improve the Kreiss-Oliger dissipation by weighting it by the shift to suppress noise near the black hole horizon. With these modifications, the fourth order hybrid operator reduces the constraint violation outside the horizon by a factor of $\\simeq 50$ relative to current explicit practice, and the sixth order hybrid by up to a factor of three. Both modifications are point-wise and carry over directly to three-dimensional binary black hole simulations.",
+    "arxiv_id": "2612.25040v1",
+    "published": "2026-12-15T18:21:15Z",
+    "updated": "2026-12-15T18:21:15Z",
+    "categories": [
+      "gr-qc"
+    ]
+  },
+  {
     "title": "Tidal Excitation of Gravity Modes in Binary Neutron Star Inspirals with High-Accuracy Numerical Relativity",
     "authors": [
       "Elias R. Most"
@@ -100,6 +119,24 @@
     "arxiv_id": "2612.13853v1",
     "published": "2026-12-08T19:01:03Z",
     "updated": "2026-12-08T19:01:03Z",
+    "categories": [
+      "gr-qc",
+      "astro-ph.HE",
+      "hep-ph",
+      "hep-th"
+    ]
+  },
+  {
+    "title": "Nonlinear dynamics of black-hole microstates",
+    "authors": [
+      "Alexandru Dima",
+      "Marco Melis",
+      "Paolo Pani"
+    ],
+    "abstract": "The fuzzball paradigm of string theory replaces the black-hole horizon with an ensemble of smooth, horizonless microstate geometries, accounting for the Bekenstein-Hawking entropy without singularities or information loss. For this picture to describe real black holes, microstates must not only share the charges of a black hole but also be dynamically viable, a question so far addressed only at the linear level. We perform the first nonlinear evolutions of black-hole microstate geometries in supergravity, combining numerical-relativity simulations of five-dimensional solitons with new solutions and an analytic turning-point criterion for their stability. All known non-supersymmetric solitons that share the charges of a black hole are unstable: their Kaluza-Klein bubble expands, migrates to a stable horizonless branch, or collapses into a black string, in some cases with universal growth rates and end states fixed by hidden dualities of the reduced theory. These fast, burst-like instabilities reveal the highly coherent nature of these states, which makes them poor models of long-lived black holes. We then construct and evolve axion-dressed topological stars in five-dimensional Einstein-Maxwell theory, which include, to our knowledge, the first non-supersymmetric microstate geometries that share the conserved charges of a black string and are radially stable. When ultracompact, they ring down with long-lived modes and echoes. Their Chern-Simons counterpart in minimal supergravity is analytical and lies just outside the black-string region. Unstable microstates emit strong monopolar scalar bursts, forbidden in General Relativity, which source a breathing-mode gravitational-wave signal potentially observable by current and future detectors. These results open a new frontier for numerical relativity in supergravity, from stability surveys of microstates to their binary coalescence.",
+    "arxiv_id": "2612.13853v2",
+    "published": "2026-12-08T19:01:03Z",
+    "updated": "2026-12-14T21:18:21Z",
     "categories": [
       "gr-qc",
       "astro-ph.HE",
