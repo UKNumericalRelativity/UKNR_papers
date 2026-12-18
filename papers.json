@@ -1,5 +1,22 @@
 [
   {
+    "title": "Spatial projection of Kerr quasinormal modes from numerical data",
+    "authors": [
+      "Lionel London",
+      "Stef J. B. Husken",
+      "Davina Nwachukwu",
+      "Melize Ferrus",
+      "Michelle Foucoin"
+    ],
+    "abstract": "Merging black holes ring down in quasinormal modes (QNMs), whose amplitudes support tests of gravity; yet, in simulations, amplitude estimation remains complicated by overfitting. We show how to project QNMs from a single spatial slice using dual QNMs regularized by a finite basis, yielding one amplitude per QNM without a fitting window. Our method recovers fundamental, retrograde and overtone amplitudes from noisy test data, and reveals the unconventional QNMs. It paves the way for routine QNM extraction in numerical relativity, and so for sharper ringdown models and tests for new physics.",
+    "arxiv_id": "2612.28375v1",
+    "published": "2026-12-17T10:47:29Z",
+    "updated": "2026-12-17T10:47:29Z",
+    "categories": [
+      "gr-qc"
+    ]
+  },
+  {
     "title": "Long, high-accuracy SpEC waveforms for black hole-neutron star binaries across mass ratio and tidal deformability",
     "authors": [
       "Tia Martineau",
