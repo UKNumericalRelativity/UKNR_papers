@@ -1,5 +1,21 @@
 [
   {
+    "title": "The limits of black hole spectroscopy",
+    "authors": [
+      "Jaime Redondo-Yuste",
+      "Sophia Yi",
+      "Emanuele Berti"
+    ],
+    "abstract": "Black hole spectroscopy tests general relativity and the nature of compact objects by resolving several quasinormal modes (QNMs) in the postmerger gravitational wave signal. Current observations are already able to resolve one or sometimes two QNMs. Is there a fundamental limit to how many QNMs observation data can inform as detectors improve, or will we simply keep resolving more and more modes with increasingly louder signals? We address this question by modeling the ringdown as a linear Gaussian process in the mode amplitudes. We build physical priors for the amplitudes from post-Newtonian theory and fits to numerical relativity, then ask how much the data can add to this prior knowledge. Because the model is Gaussian, statistics such as the expected information gain and Bayes factor for each mode can be calculated analytically, even with hundreds of candidate QNMs. From this we define a count of detectable modes, which we show grows as the logarithm of the signal-to-noise ratio. The same calculation gives the order in which modes become detectable for different binary configurations. We provide a modular code (mqnm) that allows the user to predict the list of observable QNMs as determined by their detection criterion of choice, and given arbitrary binary parameters and signal-to-noise ratio, in a matter of seconds.",
+    "arxiv_id": "2612.29529v1",
+    "published": "2026-12-17T19:00:13Z",
+    "updated": "2026-12-17T19:00:13Z",
+    "categories": [
+      "gr-qc",
+      "astro-ph.HE"
+    ]
+  },
+  {
     "title": "Spatial projection of Kerr quasinormal modes from numerical data",
     "authors": [
       "Lionel London",
@@ -49,6 +65,22 @@
     "arxiv_id": "2612.26593v1",
     "published": "2026-12-16T13:51:17Z",
     "updated": "2026-12-16T13:51:17Z",
+    "categories": [
+      "gr-qc",
+      "astro-ph.IM"
+    ]
+  },
+  {
+    "title": "Eccentric memories: a waveform model for the $(\\ell=2,m=0)$ mode of eccentric binary black holes",
+    "authors": [
+      "Maria Rosselló-Sastre",
+      "Antoni Ramos-Buades",
+      "Sascha Husa"
+    ],
+    "abstract": "We present IMRPhenomTEHM_20, a phenomenological model for the $(\\ell=2,m=0)$ spin-weighted spherical harmonic mode of the gravitational wave signal from eccentric binary black holes with nonprecessing spins, including both its quasinormal-mode ringdown and the displacement (or DC) memory. It extends the eccentric time domain model IMRPhenomTEHM, with the $(\\ell,|m|)=\\{(2,2),(2,1),(3,3),(4,4),(5,5)\\}$ multipoles, and we present optimized implementations, with time domain multibanding in all multipoles, of both IMRPhenomTEHM and its quasicircular counterpart IMRPhenomTHM. We add the instantaneous, tail and oscillatory memory eccentric post-Newtonian corrections to the $(2,0)$ mode of IMRPhenomTHM_20, calibrated to quasi-circular numerical relativity simulations, and compute the DC memory from the eccentric modes through the Bondi-Metzner-Sachs balance laws. Against 186 public numerical relativity simulations from the Simulating eXtreme Spacetimes catalog with initial eccentricities up to $\\sim0.8$, its median $(2,0)$ mode mismatches are below $0.5\\%$ for $20$-$200\\,M_\\odot$, and the $(2,0)$ mode adds at most $\\sim20\\%$ to the cost of the optimized waveform. We perform Bayesian parameter estimation on zero-noise injections of model and numerical relativity waveforms to assess the accuracy and impact of the $(2,0)$ mode on eccentric signals. We also analyze three GWTC-4.0 eccentric candidates, GW230712_090405, GW231123_135430 and GW231224_024321, and find no evidence for the $(2,0)$ mode, nor decisive evidence for eccentricity. Its accuracy and efficiency make IMRPhenomTEHM_20 suited to large-catalog analyses and to searches for memory in eccentric binaries.",
+    "arxiv_id": "2612.26593v2",
+    "published": "2026-12-16T13:51:17Z",
+    "updated": "2026-12-18T08:54:16Z",
     "categories": [
       "gr-qc",
       "astro-ph.IM"
@@ -890,75 +922,6 @@
       "gr-qc",
       "astro-ph.CO",
       "hep-th"
-    ]
-  },
-  {
-    "title": "Gravitational waves from highly charged binary black holes in Einstein-Maxwell-dilaton theory",
-    "authors": [
-      "Ryoto Tomie",
-      "Kai Togashi",
-      "Kitaro Taniguchi",
-      "Ryotaro Kase"
-    ],
-    "abstract": "We perform fully nonlinear numerical-relativity simulations of electrically charged binary black hole mergers in Einstein-Maxwell-dilaton (EMD) theory, varying the magnitude and relative sign of the input charges and the dilaton coupling $a$. In the weak-charge sequence, the dominant gravitational waveforms remain close to the neutral vacuum baseline of general relativity and are visually indistinguishable across the sampled couplings, consistent with earlier EMD simulations. For the highly charged binaries with equal-magnitude opposite charges, however, the dominant gravitational strain exhibits visible differences between the EMD cases with $a\\neq0$ and the charged Einstein-Maxwell reference at $a=0$. At $a=1$, the coordinate-time interval from the same separation to the waveform-based merger is approximately $62\\%$ shorter than for the neutral binary. In this high-charge sequence at fixed input charges, increasing $a$ strengthens the scalar dressing while leaving the individual dilaton-weighted horizon charges nearly unchanged. Within the same sequence, increasing $a$ across the sampled values decreases the dipolar electromagnetic-flux peak, increases the scalar-flux peak, and modestly lengthens the merger interval. The sampled like-charged binaries have corresponding merger intervals approximately $15\\%$-$20\\%$ longer than the neutral baseline and emit predominantly quadrupolar electromagnetic radiation. At $a=1$ and $a=\\sqrt{3}$, the like-charged mergers leave charged remnants with scalar fields consistent with secondary dilaton hair. The opposite-charge remnants instead approach neutral black holes without stationary scalar hair.",
-    "arxiv_id": "2610.31177v1",
-    "published": "2026-10-22T12:30:24Z",
-    "updated": "2026-10-22T12:30:24Z",
-    "categories": [
-      "gr-qc",
-      "hep-th"
-    ]
-  },
-  {
-    "title": "Accurate initial data for Cauchy-characteristic evolution",
-    "authors": [
-      "Guido Da Re",
-      "Keefe Mitman",
-      "Leo C. Stein",
-      "Nils Deppe",
-      "Himanshu Chaudhary",
-      "Dongze Sun",
-      "Michael Boyle",
-      "Kyle C. Nelli",
-      "Mark A. Scheel",
-      "Saul A. Teukolsky"
-    ],
-    "abstract": "Accurate gravitational-wave (GW) templates from numerical-relativity (NR) simulations are essential for GW science. These templates are typically computed at finite radii and extrapolated to future null infinity $\\mathscr{I}^{+}$, the asymptotic boundary of spacetime. However, this procedure is known to not accurately capture momentum fluxes and memory effects, limiting the accuracy of waveform models and data analyses that rely on them. Cauchy-characteristic evolution (CCE) instead integrates Einstein's equations along outgoing null hypersurfaces from a Cauchy simulation's finite-radius worldtube to $\\mathscr{I}^{+}$. Its accuracy, though, has been limited by initial data that produce long-lived spurious transients, which contaminate several cycles of the waveform emitted by the binary coalescence. We identify incorrect initial angular coordinates as the source of these transients. We construct initial data that matches the Cauchy worldtube data through second order in the radial derivatives and solve for the angular coordinates consistent with the resulting radial profile. These improvements remove the unphysical transient: a $10\\%$ modulation of a binary black hole's $(2,2)$ mode amplitude lasting over $1000\\,M$ disappears, and the late-time tail of a head-on black hole collision is recovered. The construction is independent of the Cauchy formulation and allows archived simulations to be reprocessed with CCE, paving the way for improved GW catalogs.",
-    "arxiv_id": "2610.30268v1",
-    "published": "2026-10-21T18:00:08Z",
-    "updated": "2026-10-21T18:00:08Z",
-    "categories": [
-      "gr-qc"
-    ]
-  },
-  {
-    "title": "The shape of nonlinearity in binary-black-hole dynamics",
-    "authors": [
-      "Tousif Islam"
-    ],
-    "abstract": "Black-hole perturbation theory remains remarkably accurate beyond its formal small-mass-ratio regime, but what limits this accuracy remains unclear. We develop a modular time-domain Teukolsky framework that isolates finite-mass-ratio corrections to the orbital dynamics while keeping the radiation at first perturbative order. Comparisons with numerical relativity show that the dominant source of discrepancy changes across the waveform. For nonspinning binaries, the available second-order dissipative flux removes $87\\%$ of the inspiral rate discrepancy, bringing it to within $\\sim1\\%$ of numerical relativity. For precessing binaries, we identify a $ν^2\\sin^2ι$ dependence in the inspiral time rescaling that is not explained by the leading orbit-averaged post-Newtonian terms, suggesting finite-mass-ratio corrections to precessional dynamics. Near merger, the same dissipative correction removes only $1$--$2\\%$ of the discrepancy. We show instead that the merger offset is quantitatively accounted for by the difference between the initial Kerr background used in the perturbative evolution and the remnant black hole, with $96\\%$ of the leading predicted frequency shift arising from the change in spin rather than mass. We release $1571$ time-domain waveforms for $348$ binaries as the Vishveshwara Catalog.",
-    "arxiv_id": "2610.27164v1",
-    "published": "2026-10-19T19:01:29Z",
-    "updated": "2026-10-19T19:01:29Z",
-    "categories": [
-      "gr-qc"
-    ]
-  },
-  {
-    "title": "Binary Black Hole Puncture Initial Data with Physics-Informed Neural Networks",
-    "authors": [
-      "Thiago Assumpção",
-      "Ignacio Brevis",
-      "Irene Pitsiladi",
-      "Martin Zinzen",
-      "Miguel Bezares"
-    ],
-    "abstract": "We present Pinndorama, a physics-informed neural network (PINN) code for solving the Hamiltonian constraint in the puncture formalism. The networks are trained solely on the governing equation and boundary conditions, without an analytical or perturbative guiding solution, with collocation points sampled in curvilinear coordinates. Training combines two optimization algorithms: an initial stage using adaptive moment estimation (Adam), followed by the self-scaled Broyden quasi-Newton method. We apply this approach to a spherically symmetric test problem with a known exact solution, axisymmetric binary punctures with unequal spins, and a fully three-dimensional GW150914-like configuration with unequal spins and orbital momenta. Comparisons with the NRPyElliptic solver yield relative $L^2$ errors of order $10^{-8}$ in axisymmetry and $10^{-5}$ in three dimensions. In addition, we reduce the hyperbolic-relaxation time in NRPyElliptic by a factor of approximately $4.6$ by training a parametric network that takes the puncture spin as input and provides a physics-informed initial guess to the solver. These results demonstrate that PINNs can provide accurate binary-puncture initial data and complement conventional elliptic solvers in numerical relativity.",
-    "arxiv_id": "2610.27094v1",
-    "published": "2026-10-19T18:00:21Z",
-    "updated": "2026-10-19T18:00:21Z",
-    "categories": [
-      "gr-qc"
     ]
   }
 ]
