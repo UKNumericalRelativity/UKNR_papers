@@ -292,10 +292,40 @@
     <div class="container">
         <div class="header">
             <h1>Numerical Relativity Papers</h1>
-            <div class="last-updated">Last updated: 2026-12-21 14:31:02 UTC</div>
+            <div class="last-updated">Last updated: 2026-12-22 13:39:15 UTC</div>
         </div>
         
         <main>
+
+            <article class="paper">
+                <div class="paper-date">21 December 2026</div>
+                <div class="paper-title">
+                    <a href="https://arxiv.org/abs/2612.35015v1" target="_blank" rel="noopener">Hyper-Accreting Neutrino-Cooled Disk in the Aftermath of a Black-hole Neutron-star Merger</a>
+                </div>
+                <div class="abstract-section">
+                    <div class="abstract-toggle">
+                        <span class="arrow">▶</span>
+                        <span>Abstract</span>
+                    </div>
+                </div>
+                <div class="paper-authors">Oliver Steppohn, Sebastiano Bernuzzi, Max Jacobi, Luis Felipe Longo Micchi, Maitraya K Bhattacharyya, Yi Qiu, Ruocheng Zhai and 2 others</div>
+                <div class="paper-abstract">We perform three-dimensional numerical-relativity neutrino-radiation magnetohydrodynamics simulations of black-hole neutron-star mergers, covering the final orbits and up to a hundred milliseconds after merger. The simulations employ a gray two-moment neutrino transport scheme with neutrino number evolution, updated weak interaction rates, and a mesh-refinement criterion that uniformly resolves the accretion disk down to $120\,\mathrm{m}$. The remnant disk is geometrically thick and hyperaccreting at a rate decreasing from $10$ to $0.1\,M_\odot/\mathrm{s}$ and is characterized by approximately constant specific angular momentum ${\sim}\,8\times10^{16}~\mathrm{cm}^2/\mathrm{s}$. Its evolution is neutrino-cooling dominated, resulting in a neutron-rich state with electron fraction ${\approx}\,0.1$ and temperatures of a few MeV; a transition to an advective regime is expected beyond the simulated timescales. At the highest resolution, we resolve MRI turbulence across a significant fraction of the disk and observe amplification of the toroidal magnetic field. The poloidal component however progressively dissipates, and we find no evidence of sustained magnetic buoyancy. Angular momentum transport is dominated by Reynolds rather than Maxwell stresses; the dimensionless horizon magnetic flux thus increases primarily due to the declining accretion rate. A magnetically arrested disk is unlikely to form within the disk lifetime (of order one second), precluding efficient black-hole rotational energy extraction through the Blandford-Znajek mechanism.</div>
+            </article>
+
+            <article class="paper">
+                <div class="paper-date">19 December 2026</div>
+                <div class="paper-title">
+                    <a href="https://arxiv.org/abs/2612.32178v1" target="_blank" rel="noopener">100 Black Holes in Numerical Relativity on GPUs with BAMcore</a>
+                </div>
+                <div class="abstract-section">
+                    <div class="abstract-toggle">
+                        <span class="arrow">▶</span>
+                        <span>Abstract</span>
+                    </div>
+                </div>
+                <div class="paper-authors">Bernd Brügmann, Henrique Gieg, Felix M. Heinze, Guilherme Leite Bruzão, Ivan Markin, Ananya Adhikari, Leon Berthel and 9 others</div>
+                <div class="paper-abstract">Numerical relativity simulations address computational challenges of increasing complexity. We present BAMcore, a new code that implements the methods of the codes BAM and bamps for GPU computing with Kokkos and MPI. As a first step, fourth-order finite differencing methods with adaptive mesh refinement have been implemented for vacuum spacetimes. Features include refinements on cell-centered grids in a global octree, a fourth-order multigrid elliptic solver on the same grids, and local time-stepping with dense Runge-Kutta methods at refinement boundaries. The puncture method for black hole initial data, evolutions, black hole parameter estimates, and gravitational wave extraction is available. As examples we show critical collapse of Brill waves in 3d, and first exploratory simulations of $N > 2$ black holes up to $N=100$. We consider compact black hole clusters with randomized initial positions and momenta that collapse toward a central black hole in about twice the free-fall time. Such clusters benefit from spatial and temporal local refinements, ranging from high resolution near each black hole puncture to large grids in the wave zone. Such dynamic grids pose a non-trivial challenge for distributed GPU computing. We demonstrate robust performance of BAMcore for up to $N=100$ black holes on small GPU clusters.</div>
+            </article>
 
             <article class="paper">
                 <div class="paper-date">17 December 2026</div>
@@ -1120,21 +1150,6 @@
                 </div>
                 <div class="paper-authors">Eleonora Loffredo, Diego Vescovi, Albino Perego, Federico Maria Guercilena, Sergio Cristallo</div>
                 <div class="paper-abstract">Binary neutron star (BNS) mergers are among the primary sites of the rapid neutron-capture (r-)process. In mergers with long-lived remnants, sustained neutrino irradiation raises the electron fraction of the disc wind ejecta, modifying the resulting nucleosynthesis pattern. Yields from numerical-relativity simulations with accurate neutrino transport are needed to quantify the contribution of BNS mergers to the Galactic production of heavy elements and to interpret kilonova spectra. We present and publicly release tracer trajectories and nucleosynthesis yields for eight BNS mergers forming long-lived neutron star remnants, obtained from general-relativistic simulations with M1 neutrino transport, spanning two equations of state (DD2 and SFHo), and a range of total masses and mass ratios. Passive tracer particles following the dynamical and wind ejecta were post-processed with the nuclear reaction network WinNet up to 1 Gyr. The yields and tracer trajectories are available on the MARTINI platform. At 1 day, the production of light and first-peak elements (He, Ni, Sr, and Y) is similar across models and is primarily enhanced by the neutrino-irradiated disc wind. The yields of heavy nuclei vary by more than one order of magnitude, with unequal-mass binaries producing the largest amounts owing to their more neutron-rich ejecta. Our He yields, particularly in the wind, exceed those of recent studies based on an M0 neutrino scheme, consistent with the stronger neutrino irradiation resulting from an M1 scheme. At 1 Gyr, all models reproduce the second and third solar r-process peaks, but differ in the first peak, the lanthanide region, the mass range between the first and second peaks, and the trans-lead region, reflecting the electron fraction distribution of the ejecta and the dynamical and wind contributions. Two equal-mass models provide a close match to the solar pattern.</div>
-            </article>
-
-            <article class="paper">
-                <div class="paper-date">23 October 2026</div>
-                <div class="paper-title">
-                    <a href="https://arxiv.org/abs/2610.32592v1" target="_blank" rel="noopener">Stochastic dynamics of cosmological inflation in general relativity</a>
-                </div>
-                <div class="abstract-section">
-                    <div class="abstract-toggle">
-                        <span class="arrow">▶</span>
-                        <span>Abstract</span>
-                    </div>
-                </div>
-                <div class="paper-authors">Yoann L. Launay</div>
-                <div class="paper-abstract">The theory of Inflation, supplemented by fluctuations of the quantum vacuum, is the leading paradigm to explain the correlations of inhomogeneities at very large distances in the Universe. Particle physics methods fail when strong non-linearity and non-perturbativity are involved, leaving a whole landscape of untestable scenarios of inflation. Starobinsky's stochastic inflation can in principle treat inflationary inhomogeneities nonlinearly and classically as the Hubble radius becomes smaller than their wavelengths, but it was never formulated in full general relativity, which motivates this thesis. Using the Keldysh formalism of nonequilibrium quantum field theory, we first develop a validity criterion for the use of classical computations, and thus simulations, to probe inflationary interactions, finding analytically that the bispectrum can be extracted from slightly sub-Hubble scales in quasi-de Sitter spacetimes. We then provide the first analytical solutions to the constraints for inhomogeneous initial conditions of numerical relativity simulations of inflation, and use them to explore its nonperturbative regime. Our main contribution is to obtain stochastic equations for the full set of inflaton equations in general relativity: this description incorporates the full nonlinear and backreacting evolution, is small-gauge-invariant, and is free of historical assumptions such as the gradient-free separate universe approximation. We implement these equations in the BSSN formulation of numerical relativity, demonstrating their correctness in slow-roll and ultra slow-roll scenarios via the satisfaction of the constraints, with a first look at eternal inflation. Finally, we extend our coarse-graining methods beyond General Relativity and single-field inflation, offering a phenomenological framework with the ambition of serving as a numerical particle collider for the early universe.</div>
             </article>
 
         </main>

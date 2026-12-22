@@ -1,5 +1,55 @@
 [
   {
+    "title": "Hyper-Accreting Neutrino-Cooled Disk in the Aftermath of a Black-hole Neutron-star Merger",
+    "authors": [
+      "Oliver Steppohn",
+      "Sebastiano Bernuzzi",
+      "Max Jacobi",
+      "Luis Felipe Longo Micchi",
+      "Maitraya K Bhattacharyya",
+      "Yi Qiu",
+      "Ruocheng Zhai",
+      "David Radice",
+      "Albino Perego"
+    ],
+    "abstract": "We perform three-dimensional numerical-relativity neutrino-radiation magnetohydrodynamics simulations of black-hole neutron-star mergers, covering the final orbits and up to a hundred milliseconds after merger. The simulations employ a gray two-moment neutrino transport scheme with neutrino number evolution, updated weak interaction rates, and a mesh-refinement criterion that uniformly resolves the accretion disk down to $120\\,\\mathrm{m}$. The remnant disk is geometrically thick and hyperaccreting at a rate decreasing from $10$ to $0.1\\,M_\\odot/\\mathrm{s}$ and is characterized by approximately constant specific angular momentum ${\\sim}\\,8\\times10^{16}~\\mathrm{cm}^2/\\mathrm{s}$. Its evolution is neutrino-cooling dominated, resulting in a neutron-rich state with electron fraction ${\\approx}\\,0.1$ and temperatures of a few MeV; a transition to an advective regime is expected beyond the simulated timescales. At the highest resolution, we resolve MRI turbulence across a significant fraction of the disk and observe amplification of the toroidal magnetic field. The poloidal component however progressively dissipates, and we find no evidence of sustained magnetic buoyancy. Angular momentum transport is dominated by Reynolds rather than Maxwell stresses; the dimensionless horizon magnetic flux thus increases primarily due to the declining accretion rate. A magnetically arrested disk is unlikely to form within the disk lifetime (of order one second), precluding efficient black-hole rotational energy extraction through the Blandford-Znajek mechanism.",
+    "arxiv_id": "2612.35015v1",
+    "published": "2026-12-21T15:27:05Z",
+    "updated": "2026-12-21T15:27:05Z",
+    "categories": [
+      "astro-ph.HE",
+      "gr-qc"
+    ]
+  },
+  {
+    "title": "100 Black Holes in Numerical Relativity on GPUs with BAMcore",
+    "authors": [
+      "Bernd Brügmann",
+      "Henrique Gieg",
+      "Felix M. Heinze",
+      "Guilherme Leite Bruzão",
+      "Ivan Markin",
+      "Ananya Adhikari",
+      "Leon Berthel",
+      "Daniela Cors",
+      "Conner Dailey",
+      "Tim Dietrich",
+      "Jorge Expósito-Patiño",
+      "David Hilditch",
+      "Krinio Marouda",
+      "Anna Neuweiler",
+      "Hannes R. Rüter",
+      "Mads Sørensen"
+    ],
+    "abstract": "Numerical relativity simulations address computational challenges of increasing complexity. We present BAMcore, a new code that implements the methods of the codes BAM and bamps for GPU computing with Kokkos and MPI. As a first step, fourth-order finite differencing methods with adaptive mesh refinement have been implemented for vacuum spacetimes. Features include refinements on cell-centered grids in a global octree, a fourth-order multigrid elliptic solver on the same grids, and local time-stepping with dense Runge-Kutta methods at refinement boundaries. The puncture method for black hole initial data, evolutions, black hole parameter estimates, and gravitational wave extraction is available. As examples we show critical collapse of Brill waves in 3d, and first exploratory simulations of $N > 2$ black holes up to $N=100$. We consider compact black hole clusters with randomized initial positions and momenta that collapse toward a central black hole in about twice the free-fall time. Such clusters benefit from spatial and temporal local refinements, ranging from high resolution near each black hole puncture to large grids in the wave zone. Such dynamic grids pose a non-trivial challenge for distributed GPU computing. We demonstrate robust performance of BAMcore for up to $N=100$ black holes on small GPU clusters.",
+    "arxiv_id": "2612.32178v1",
+    "published": "2026-12-19T13:58:36Z",
+    "updated": "2026-12-19T13:58:36Z",
+    "categories": [
+      "gr-qc"
+    ]
+  },
+  {
     "title": "The limits of black hole spectroscopy",
     "authors": [
       "Jaime Redondo-Yuste",
@@ -907,21 +957,6 @@
     "updated": "2026-10-27T19:34:11Z",
     "categories": [
       "astro-ph.HE"
-    ]
-  },
-  {
-    "title": "Stochastic dynamics of cosmological inflation in general relativity",
-    "authors": [
-      "Yoann L. Launay"
-    ],
-    "abstract": "The theory of Inflation, supplemented by fluctuations of the quantum vacuum, is the leading paradigm to explain the correlations of inhomogeneities at very large distances in the Universe. Particle physics methods fail when strong non-linearity and non-perturbativity are involved, leaving a whole landscape of untestable scenarios of inflation. Starobinsky's stochastic inflation can in principle treat inflationary inhomogeneities nonlinearly and classically as the Hubble radius becomes smaller than their wavelengths, but it was never formulated in full general relativity, which motivates this thesis. Using the Keldysh formalism of nonequilibrium quantum field theory, we first develop a validity criterion for the use of classical computations, and thus simulations, to probe inflationary interactions, finding analytically that the bispectrum can be extracted from slightly sub-Hubble scales in quasi-de Sitter spacetimes. We then provide the first analytical solutions to the constraints for inhomogeneous initial conditions of numerical relativity simulations of inflation, and use them to explore its nonperturbative regime. Our main contribution is to obtain stochastic equations for the full set of inflaton equations in general relativity: this description incorporates the full nonlinear and backreacting evolution, is small-gauge-invariant, and is free of historical assumptions such as the gradient-free separate universe approximation. We implement these equations in the BSSN formulation of numerical relativity, demonstrating their correctness in slow-roll and ultra slow-roll scenarios via the satisfaction of the constraints, with a first look at eternal inflation. Finally, we extend our coarse-graining methods beyond General Relativity and single-field inflation, offering a phenomenological framework with the ambition of serving as a numerical particle collider for the early universe.",
-    "arxiv_id": "2610.32592v1",
-    "published": "2026-10-23T13:17:00Z",
-    "updated": "2026-10-23T13:17:00Z",
-    "categories": [
-      "gr-qc",
-      "astro-ph.CO",
-      "hep-th"
     ]
   }
 ]
