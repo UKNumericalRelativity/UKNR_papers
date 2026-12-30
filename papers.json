@@ -1,5 +1,37 @@
 [
   {
+    "title": "Probing Finite-Temperature Hadron--Quark Phase Transitions with Kilohertz QPOs in Short Gamma-Ray Bursts",
+    "authors": [
+      "Yong-Jia Huang",
+      "Bo Gao",
+      "Shao-Peng Tang",
+      "Yi-Zhong Fan"
+    ],
+    "abstract": "The nature of hot, dense nuclear matter remains an open question. Binary neutron star mergers directly access this regime, but their kilohertz post-merger gravitational waves lie beyond current detector sensitivity. Pairing dual kilohertz quasi-periodic oscillations (QPOs) in the short gamma-ray bursts GRB~910711 and GRB~931101B with 100 multi-messenger-calibrated numerical-relativity simulations yields a self-consistent hypermassive neutron star (HMNS) interpretation. Under this mode assignment, non-parametric equation-of-state posteriors and HMNS stability limits give cosmological redshifts ($z\\approx0.21,\\,0.32$) and isotropic gamma-ray energies ($E_{γ,\\mathrm{iso}}\\sim4.9\\times10^{49}\\,\\mathrm{erg}$) characteristic of merger-driven short bursts. Joint two-QPO inference limits sustained upward shifts of the dominant post-merger frequency $f_2$ above the baseline to $Δf_2\\le+283\\,\\mathrm{Hz}$ ($95\\%$ credibility), while the narrow observed $f_2$ widths (quality factors $Q_{\\log}\\ge20$) constrain continuous $f_2$ drift below $\\sim200\\,\\mathrm{Hz}$ and disfavor a prominent two-peak $f_2$ structure. Together, these bounds provide the first tentative observational constraint disfavoring strong finite-temperature first-order hadron--quark phase transitions.",
+    "arxiv_id": "2612.46617v1",
+    "published": "2026-12-29T13:51:30Z",
+    "updated": "2026-12-29T13:51:30Z",
+    "categories": [
+      "astro-ph.HE",
+      "hep-ph",
+      "nucl-th"
+    ]
+  },
+  {
+    "title": "Radiation transport in dynamical spacetimes via spherical harmonics",
+    "authors": [
+      "Erik Wessel",
+      "Vasileios Paschalidis"
+    ],
+    "abstract": "We present a new method for directly solving the frequency-integrated radiation transport equations in dynamical spacetimes based on spherical harmonic decompositions. Our scheme generalizes the $FP_N$ approach, previously developed in flat space, to arbitrary spacetimes by introducing new operators that account for the red-shifting and ray-bending effects. The latter are derived via the spin-weighted spherical harmonic formalism. This generalized $FP_N$ system is solved by a highly efficient finite-volume scheme employing a custom Riemann solver, which we implement in the Einstein Toolkit. In this paper we confine our focus to the vacuum regime, which is challenging for $FP_N$ schemes owing to negative intensity artifacts that arise there. We devise a novel adaptive pre-limiter that guarantees the satisfaction of the weak energy condition at little computational expense. We also identify optimal filtering parameters that minimize the activity of the pre-limiter while keeping the filtering opacity low. A suite of original convergence tests are developed and performed to verify the performance of this code under the full set of local non-inertial coordinate effects. Beam propagation and self-convergence tests are also carried out in non-inertial and dynamical coordinates as well as a black hole spacetime, and the robustness of our scheme is demonstrated. By developing this radiation transport method, we aim to bring the natural efficiency advantages of a spherical harmonic-based approach to the rigorous astrophysical modeling challenges of numerical relativity.",
+    "arxiv_id": "2612.46371v1",
+    "published": "2026-12-29T10:44:20Z",
+    "updated": "2026-12-29T10:44:20Z",
+    "categories": [
+      "astro-ph.HE"
+    ]
+  },
+  {
     "title": "Summation-by-Parts Scheme for a Conservation Law: Tests on Spherical and Static Backgrounds",
     "authors": [
       "Shalabh Gautam",
