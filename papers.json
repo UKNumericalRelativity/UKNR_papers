@@ -1,5 +1,38 @@
 [
   {
+    "title": "Primordial black holes from the collapse of thin-wall curvature bubbles",
+    "authors": [
+      "Haipeng An",
+      "Xuan Zeng"
+    ],
+    "abstract": "We investigate the formation of primordial black holes (PBHs) from the collapse of spherical thin-wall curvature bubbles in a radiation-dominated universe using numerical relativity. We consider step and logarithmic curvature profiles and determine the PBH mass as a function of the initial curvature amplitude $μ$, from the near-critical regime to the large-amplitude limit, including subsequent radiation accretion. We identify three distinct collapse regimes. Near the collapse threshold, the inward-propagating compression wave focuses at the center, and the asymptotic PBH mass follows the critical scaling $M_{\\rm PBH}/M_{H,b}=K(μ-μ_*)^γ$, where $M_{H,b}$ is the background horizon mass at Hubble entry of the bubble scale. At a relative smoothing width of $σ/L_b=0.01$, we obtain $(μ_*,K,γ)=(0.3821,2.96,0.3536)$ and $(0.4142,2.89,0.3544)$ for the step and logarithmic profiles, respectively. At intermediate amplitudes, the collapsing shell becomes trapped before reaching the center, leading to a rapid increase in the PBH mass and a departure from critical scaling. At larger amplitudes, the apparent horizon first forms at a bifurcation sphere associated with the outer throat, and the PBH mass approaches a plateau nearly independent of the initial amplitude. Extrapolating to vanishing smoothing width, we find distinct collapse thresholds of $μ_c\\simeq 0.373$ and $0.407$, respectively, but a common formation mass of approximately $2.8M_{H,b}$. Subsequent accretion nearly doubles the PBH mass, yielding an estimated asymptotic plateau of $5.55M_{H,b}$ for the logarithmic profile. We provide an empirical fitting formula that reproduces the asymptotic PBH mass across all three regimes with sub-percent root-mean-square relative residuals.",
+    "arxiv_id": "2612.47948v1",
+    "published": "2026-12-30T07:52:52Z",
+    "updated": "2026-12-30T07:52:52Z",
+    "categories": [
+      "astro-ph.CO",
+      "gr-qc"
+    ]
+  },
+  {
+    "title": "The long-term impact of large-amplitude initial magnetic fields in binary neutron star mergers",
+    "authors": [
+      "T. Celora",
+      "C. Palenzuela",
+      "D. Viganò",
+      "R. Aguilera-Miret",
+      "A. Guseva"
+    ],
+    "abstract": "Magnetic fields are central to jet launching in binary neutron star merger remnants. These fields are amplified and reorganised by magnetohydrodynamic turbulence, which remains prohibitively expensive to resolve in long-term numerical-relativity simulations. A common way to sidestep the initial amplification phase is to start the long-term evolution from a strong magnetic field, whose topology is usually idealised as purely poloidal. We investigate how this choice affects the subsequent dynamics. We propose to initialise the field with the \"Kazantsev\" spectrum expected from a turbulent dynamo driven by the Kelvin-Helmholtz instability, here calibrated to reach the saturated state of a previous large-eddy simulation. We compare the long-term evolution of a long-lived hypermassive neutron star remnant initialised with this set-up with a strong, purely poloidal field, keeping everything else identical. Between the two, we find a delay of $\\mathcal{O}(100\\,\\mathrm{ms})$ in the evolution of several diagnostics relevant to jet-launching physics, accompanied by a slower build-up of the large-scale field. This indicates that, for strong initial fields, the topology leaves a long-lasting imprint on the dynamics, with unrealistic large-scale poloidal configurations biasing simulations towards earlier and easier jet launching. Thus, a Kazantsev-type configuration appears as a better choice for exploring the long-term behaviour of merger remnants at limited computational cost.",
+    "arxiv_id": "2612.47263v1",
+    "published": "2026-12-29T19:20:58Z",
+    "updated": "2026-12-29T19:20:58Z",
+    "categories": [
+      "astro-ph.HE",
+      "gr-qc"
+    ]
+  },
+  {
     "title": "Probing Finite-Temperature Hadron--Quark Phase Transitions with Kilohertz QPOs in Short Gamma-Ray Bursts",
     "authors": [
       "Yong-Jia Huang",
